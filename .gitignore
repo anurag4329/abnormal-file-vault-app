@@ -58,9 +58,3 @@ build/
 *.bak
 *.tmp
 *~
-
-#cursor files
-.cursor
-assessment.cursorrules
-interview-context.md
-base_project_requirements.md
